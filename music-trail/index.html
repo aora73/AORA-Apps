@@ -1,1 +1,242 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Outback Music Trail 2027 – Traveller Guide</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Outback Music Trail 2027">
+<meta property="og:description" content="Self-drive musical road trip. Charleville to Mount Isa, 8–22 May 2027.">
+<meta property="og:url" content="https://aora73.github.io/AORA-Apps/music-trail/">
+<meta property="og:image" content="https://aora73.github.io/AORA-Apps/music-trail/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Outback Music Trail 2027">
+<meta name="twitter:description" content="Charleville to Mount Isa · 8–22 May 2027">
+<meta name="twitter:image" content="https://aora73.github.io/AORA-Apps/music-trail/og.jpg">
+<style>
+  :root {
+    --cream: #F5EDE0;
+    --terracotta: #C45C26;
+    --deep-red: #8B3A2A;
+    --gold: #D4A017;
+    --ink: #2C1810;
+    --soft: #4A3728;
+    --sand: #E8D5B5;
+    --dark: #1A120B;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.5;
+    padding-bottom: calc(7.25rem + env(safe-area-inset-bottom, 0px));
+  }
+  header {
+    background: var(--dark);
+    color: var(--cream);
+    padding: 1rem 1rem 0.8rem;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  header img { height: 32px; margin-bottom: 0.3rem; }
+  header h1 { font-size: 1.25rem; font-weight: 700; }
+  header p { font-size: 0.8rem; color: var(--gold); margin-top: 0.15rem; }
+  nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--dark);
+    display: flex;
+    justify-content: space-around;
+    padding: 0.45rem 0.2rem calc(0.5rem + env(safe-area-inset-bottom, 0px));
+    z-index: 200;
+    border-top: 1px solid #333;
+  }
+  nav button {
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 0.62rem;
+    line-height: 1.15;
+    padding: 0.2rem 0;
+    cursor: pointer;
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+  }
+  nav button.active { color: var(--gold); }
+  nav button span.icon { font-size: 1.15rem; }
+  .section { display: none; padding: 1rem; max-width: 800px; margin: 0 auto; }
+  .section.active { display: block; }
+  .section-logo { text-align: center; margin: 0.2rem 0 0.8rem; }
+  .section-logo img { height: 28px; opacity: 0.85; }
+  h2 { color: var(--deep-red); font-size: 1.35rem; margin: 0.3rem 0 0.8rem; border-bottom: 2px solid var(--terracotta); padding-bottom: 0.25rem; }
+  .card {
+    background: white;
+    border-radius: 12px;
+    padding: 0.9rem;
+    margin-bottom: 0.75rem;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  }
+  .card h3 { font-size: 1.02rem; color: var(--deep-red); margin-bottom: 0.25rem; }
+  .meta { font-size: 0.82rem; color: var(--soft); margin-bottom: 0.35rem; }
+  .badge {
+    display: inline-block;
+    background: var(--terracotta);
+    color: white;
+    font-size: 0.68rem;
+    padding: 2px 7px;
+    border-radius: 20px;
+    margin-right: 3px;
+    margin-bottom: 2px;
+  }
+  .badge.gold { background: var(--gold); color: var(--dark); }
+  .badge.green { background: #2E7D32; }
+  img.full { width: 100%; border-radius: 10px; margin: 0.4rem 0; }
+  .leg { display: flex; justify-content: space-between; padding: 0.55rem 0; border-bottom: 1px solid #eee; font-size: 0.92rem; }
+  .leg strong { color: var(--ink); }
+  .tip { background: var(--sand); border-left: 4px solid var(--gold); padding: 0.65rem; border-radius: 0 8px 8px 0; margin: 0.5rem 0; font-size: 0.88rem; }
+  a { color: var(--terracotta); text-decoration: none; font-weight: 500; }
+  a:hover { text-decoration: underline; }
+  .checklist label { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0.4rem 0; font-size: 0.92rem; cursor: pointer; }
+  .checklist input { margin-top: 0.25rem; accent-color: var(--terracotta); }
+  .park { margin: 0.35rem 0; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<header>
+  <img src="aora_logo_resized.jpg" alt="Australian Offroad Academy">
+  <h1>Outback Music Trail 2027</h1>
+  <p>Charleville → Mount Isa • 8–22 May • ~1,400 km</p>
+</header>
+
+<nav>
+  <button class="active" data-section="home"><span class="icon">🏠</span>Home</button>
+  <button data-section="events"><span class="icon">🎵</span>Events</button>
+  <button data-section="route"><span class="icon">🗺️</span>Route</button>
+  <button data-section="fuel"><span class="icon">⛽</span>Fuel</button>
+  <button data-section="stay"><span class="icon">🏕️</span>Stay</button>
+  <button data-section="tips"><span class="icon">💡</span>Tips</button>
+  <button data-section="prep"><span class="icon">🛠️</span>Prep</button>
+  <button data-section="check"><span class="icon">✅</span>Checklist</button>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section active">
+  <div class="section-logo"><img src="aora_logo_resized.jpg" alt="AORA"></div>
+  <h2>Welcome Travellers</h2>
+  <div class="card">
+    <p>Self-drive musical road trip through Outback Queensland. Seven towns, live music, big skies and sealed highways along the Landsborough Highway / Matilda Way.</p>
+    <p style="margin-top:0.6rem;"><strong>Super Pass ~$249</strong> — all 7 events + welcome + Dinner Under the Stars.</p>
+    <p style="margin-top:0.4rem;"><a href="https://qldmusictrails.com/trails/the-outback-trail/" target="_blank">Official tickets & info →</a></p>
+  </div>
+  <img src="route_map.jpg" alt="Route map" class="full">
+  <div class="tip">Top up fuel in every major town. Distances between services can be long. Carry water and check RACQ road conditions before each leg.</div>
+</section>
+
+<!-- EVENTS -->
+<section id="events" class="section">
+  <div class="section-logo"><img src="aora_logo_resized.jpg" alt="AORA"></div>
+  <h2>Event Calendar</h2>
+  <div class="card">
+    <h3>7 May – Welcome Event</h3>
+    <div class="meta">Charleville • Super Pass exclusive</div>
+    <p>Meet fellow travellers and kick off the trail.</p>
+  </div>
+  <div class="card">
+    <h3>8 May – Saddle Up</h3>
+    <div class="meta">Charleville Racecourse</div>
+    <span class="badge">Kingswood</span><span class="badge">Dear Tommie</span><span class="badge">Jess Holbrok</span>
+    <p style="margin-top:0.3rem;"><a href="https://qldmusictrails.com" target="_blank">Tickets →</a></p>
+  </div>
+  <div class="card">
+    <h3>11 May – Bush Dance</h3>
+    <div class="meta">Blackall Woolscour</div>
+    <span class="badge">The Smashing Bumpkins</span>
+    <p style="margin-top:0.3rem;">Music, dance and storytelling in the historic woolscour.</p>
+  </div>
+  <div class="card">
+    <h3>12 May – Outback Exchange</h3>
+    <div class="meta">Barcaldine</div>
+    <p>Legacy-themed conversations and performances.</p>
+  </div>
+  <div class="card">
+    <h3>14 May – Dusty Days</h3>
+    <div class="meta">Qantas Founders Museum, Longreach</div>
+    <span class="badge">Troy Cassar-Daley</span><span class="badge">Kingswood</span><span class="badge">Tori Darke</span>
+    <p style="margin-top:0.3rem;">Celebrating Slim Dusty’s 100th birthday year.</p>
+  </div>
+  <div class="card">
+    <h3>17 May – Diamonds</h3>
+    <div class="meta">Winton • Piano bar</div>
+    <p>Relaxed evening with local and special guest artists.</p>
+  </div>
+  <div class="card">
+    <h3>19 May – Dinner Under the Stars</h3>
+    <div class="meta">Julia Creek • Trail exclusive</div>
+    <p>Long-table gathering with music and food under the outback sky.</p>
+  </div>
+  <div class="card">
+    <h3>22 May – Outback Sounds</h3>
+    <div class="meta">Buchanan Park, Mount Isa</div>
+    <span class="badge">Pete Murray</span><span class="badge">Pierce Brothers</span><span class="badge">Y.O.G.A.</span><span class="badge">Tori Darke</span>
+    <p style="margin-top:0.3rem;">The big finale on the red dirt of Buchanan Park.</p>
+  </div>
+</section>
+
+<!-- ROUTE -->
+<section id="route" class="section">
+  <div class="section-logo"><img src="aora_logo_resized.jpg" alt="AORA"></div>
+  <h2>Route & Distances</h2>
+  <img src="route_map.jpg" alt="Route map" class="full">
+  <div class="card">
+    <div class="leg"><span>Charleville → Blackall</span><strong>303 km • ~3 hrs</strong></div>
+    <div class="leg"><span>Blackall → Barcaldine</span><strong>107 km • ~1 h 10 min</strong></div>
+    <div class="leg"><span>Barcaldine → Longreach</span><strong>108 km • ~1 h 15 min</strong></div>
+    <div class="leg"><span>Longreach → Winton</span><strong>179 km • ~2 hrs</strong></div>
+    <div class="leg"><span>Winton → Julia Creek</span><strong>273 km • ~3 hrs</strong></div>
+    <div class="leg"><span>Julia Creek → Mount Isa</span><strong>258 km • ~3 hrs</strong></div>
+    <p style="margin-top:0.7rem; font-size:0.88rem; color:var(--soft);">Total pure driving ~12–14 hours across free days. Mostly sealed Landsborough Highway / Matilda Way.</p>
+  </div>
+</section>
+
+<!-- FUEL -->
+<section id="fuel" class="section">
+  <div class="section-logo"><img src="aora_logo_resized.jpg" alt="AORA"></div>
+  <h2>Fuel Stops</h2>
+  <div class="tip">Top up in every major town. Don’t rely on smaller stops. Diesel and unleaded widely available; AdBlue in larger centres. Prices below are approximate late-Nov 2026 reports (c/L) from FuelRadar – always check live at the bowser or <a href="https://fuelradar.com.au/" target="_blank">fuelradar.com.au</a>.</div>
+  <div class="card">
+    <h3>Charleville</h3>
+    <p>BP Charleville, United, IOR. <strong>U91 ~248–250 c/L · Diesel ~284–290 c/L</strong></p>
+  </div>
+  <div class="card">
+    <h3>Blackall</h3>
+    <p>BP, Ampol, IOR 24-hour self-serve. EV charging available (Yurika on Shamrock St). <strong>U91 ~256 c/L · Diesel ~287–290 c/L</strong></p>
+  </div>
+  <div class="card">
+    <h3>Barcaldine</h3>
+    <p>Ampol, BP, IOR, OPT. Top up before the longer stretches. <strong>U91 ~270 c/L · Diesel ~290 c/L</strong></p>
+  </div>
+  <div class="card">
+    <h3>Longreach</h3>
+    <p>BP, Shell, Ampol, Caltex, IOR. Multiple options and longer hours. <strong>U91 ~220–230 c/L · Diesel ~246–259 c/L</strong> (cheapest recently ~220 / 246)</p>
+  </div>
+  <div class="card">
+    <h3>Winton</h3>
+    <p>Winton Roadhouse, Ampol. Reliable stop before the longer run north. <strong>U91 ~236–274 c/L · Diesel ~265–290 c/L</strong></p>
+  </div>
+  <div class="card">
+    <h3>Julia Creek</h3>
+    <p>Caltex (Burke Street), Woodham, IOR. <strong>U91 ~271 c/L · Diesel ~280–290 c/L</strong></p>
+  </div>
+  <div class=

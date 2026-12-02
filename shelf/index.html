@@ -13,6 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <link rel="icon" href="icons/icon-192.png">
+<script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.3/build/qrcode.min.js"></script>
 <style>
   :root {
     --paper: #f6f3ec;
@@ -84,7 +85,8 @@
     font-size: 1.15rem;
   }
   td.about { color: var(--muted); }
-  @media (max-width: 700px) { td.about { margin-top: 0.3rem; } }
+  td.qr img { width: 72px; height: 72px; display: block; }
+  @media (max-width: 700px) { td.about { margin-top: 0.3rem; } td.qr { margin-top: 0.5rem; } }
   a.open {
     display: inline-flex;
     align-items: center;
@@ -115,6 +117,7 @@
   }
   @media (min-width: 701px) {
     td { padding: 0.95rem 0.75rem 0.95rem 0; border-bottom: 1px solid var(--line); }
+    td.qr { width: 5rem; }
     td.act { width: 5.5rem; text-align: right; padding-right: 0; }
     a.open { background: transparent; color: var(--gold-deep); padding: 0; min-height: 2.75rem; }
     a.open:hover { text-decoration: underline; }
@@ -137,7 +140,7 @@
 </header>
 <main>
   <h1>Everything in one place</h1>
-  <p class="dek">The live copies. Tap a row to open it.</p>
+  <p class="dek">The live copies. Tap a row to open it. Scan the QR to open on another device.</p>
   <label class="search">
     <span class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Search</span>
     <input id="q" type="search" placeholder="Search" autocomplete="off" enterkeyhint="search">
@@ -145,7 +148,7 @@
   <p class="count" id="count"></p>
   <table>
     <thead>
-      <tr><th>Name</th><th>What it is</th><th></th></tr>
+      <tr><th>Name</th><th>What it is</th><th>QR</th><th></th></tr>
     </thead>
     <tbody id="rows"></tbody>
   </table>
@@ -186,11 +189,25 @@ function esc(s) {
 function draw() {
   const needle = q.value.trim().toLowerCase();
   const shown = ROWS.filter((row) => !needle || (row[0] + " " + row[1]).toLowerCase().includes(needle));
-    body.innerHTML = shown.map((row) => `<tr>\n    <td class=\"name\">${esc(row[0])}</td>\n    <td class=\"about\">${esc(row[1])}</td>\n    <td class=\"act\"><a class=\"open\" href=\"${esc(row[2])}\">Open</a></td>\n  </tr>`).join("");
+  body.innerHTML = shown.map((row) => `<tr>
+    <td class="name">${esc(row[0])}</td>
+    <td class="about">${esc(row[1])}</td>
+    <td class="qr"><img alt="QR code for ${esc(row[0])}" data-url="${esc(row[2])}" width="72" height="72"></td>
+    <td class="act"><a class="open" href="${esc(row[2])}">Open</a></td>
+  </tr>`).join("");
   document.getElementById("count").textContent = shown.length === ROWS.length
     ? ROWS.length + " pieces"
     : shown.length + " of " + ROWS.length;
   document.getElementById("empty").style.display = shown.length ? "none" : "block";
+  // Generate QR codes
+  document.querySelectorAll("td.qr img[data-url]").forEach((img) => {
+    const url = img.getAttribute("data-url");
+    if (url && typeof QRCode !== "undefined") {
+      QRCode.toDataURL(url, { width: 72, margin: 1, color: { dark: "#000000", light: "#ffffff" } }, function (err, dataUrl) {
+        if (!err) img.src = dataUrl;
+      });
+    }
+  });
 }
 q.addEventListener("input", draw);
 draw();

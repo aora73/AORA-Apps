@@ -85,6 +85,7 @@
   <p class="note">The kilometre marks are from each zone's Queensland Parks page. Zone 2's page lists both 21 km and 33 km, so follow the signs, not the trip meter. There's no camping in the gaps. Zone 5 has none on either side. South of zone 7, Parks marks about 22 km with no camping. South of Red Canyon, zone 4 has two no-camping areas inside the zone.</p>
   <p class="note" id="approachnote"></p>
 </section>
+<div id="aora-ad-slot"></div>
 <section id="drive">
   <h2>The drive</h2>
   <p>High-clearance 4WD only. The vehicle has to be registered and the driver licensed. Queensland road rules apply on the beach. Police do speed checks. Parks lists 80 km/h on the open beach, 40 km/h through the camping areas, 30 km/h on the inland tracks, and 10 to 20 km/h once you're in camp.</p>
@@ -221,5 +222,25 @@ document.getElementById("vap").addEventListener("change",e=>{ vap=e.target.value
 draw();
 </script>
 <script src="https://aora73.github.io/aora-shelf/ads/aora-ad.js" defer></script>
+<script>
+(function () {
+  var slot = document.getElementById("aora-ad-slot");
+  if (!slot) return;
+  var ad = null, spacer = null;
+  function move() {
+    if (!ad) ad = document.querySelector("[data-aora-ad]");
+    if (!spacer) spacer = document.querySelector("[data-aora-ad-spacer]");
+    if (!ad) return;
+    var parked = ad.parentNode === slot && (!spacer || (spacer.parentNode === slot && spacer.nextElementSibling === ad));
+    if (parked) return;
+    if (spacer) slot.appendChild(spacer);
+    slot.appendChild(ad);
+  }
+  move();
+  new MutationObserver(move).observe(document.body, { childList: true, subtree: true });
+  window.addEventListener("load", move);
+})();
+</script>
+
 </body>
 </html>

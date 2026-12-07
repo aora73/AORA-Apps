@@ -129,6 +129,7 @@
   <article class="box"><h3>Stay off the dunes, and off the soaks</h3><p>Formed tracks only. Don't drive or park on vegetated dunes. Sand pegs, not ropes around trees. Setups on the same camping tag stay within 3 metres of each other. Fresh water in the creeks and the beach soaks is not for drinking, cooking, showering or swimming, and sand spears in the foredunes are not allowed. There is no drinking water in the zones.</p></article>
   <aside class="warn"><h3>If it's windy</h3><p>Freshwater camping area is about 500 metres inland, in scribbly gum. Toilets, showers (hot water costs a couple of dollars), untreated water, and a phone. You still need a camping permit and a vehicle permit, and fires are still banned. Maximum stay is 29 nights. If a strong easterly is forecast, especially with kids or a rooftop tent, camp at Freshwater. You can still drive out to the beach during the day. Double Island Point has toilets on the northern side of the beach, when you can get there.</p></aside>
 </section>
+<div id="aora-ad-lower"></div>
 <section id="pack">
   <h2>What I pack <span id="packed" class="note"></span></h2>
   <p>Tick these off on your phone. They stay on this device. Do it before the ferry.</p>
@@ -236,6 +237,50 @@ draw();
     if (spacer) slot.appendChild(spacer);
     slot.appendChild(ad);
   }
+  var ADS = [
+    ["dingo.jpg", "Learn it with me. Then go."],
+    ["bush.jpg", "Learn how to cross a creek."],
+    ["beach.jpg", "Learn how to drive on sand."],
+    ["sxs.jpg", "Meet your team's WHS requirements."],
+    ["corp.jpg", "Train the crew before they go."]
+  ];
+  var lowerDone = false;
+  function placeLower() {
+    if (lowerDone) return;
+    var lower = document.getElementById("aora-ad-lower");
+    var first = document.querySelector("[data-aora-ad] img");
+    if (!lower || !first || !first.getAttribute("src")) return;
+    var used = first.getAttribute("src");
+    var rest = ADS.filter(function (a) { return used.indexOf(a[0]) === -1; });
+    var pick = rest[Math.floor(Math.random() * rest.length)];
+    lowerDone = true;
+    var style = document.createElement("style");
+    style.textContent = "[data-aora-ad-lower]{box-sizing:border-box;display:block;width:min(26rem,calc(100% - 2rem));margin:2.5rem auto;position:static !important;clear:both;}[data-aora-ad-lower] a{display:block;color:inherit;text-decoration:none;}[data-aora-ad-lower] img{display:block;width:100%;height:auto;}[data-aora-ad-lower] p{margin:0 0 0.4rem;font:600 0.72rem/1.2 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:0.08em;text-transform:uppercase;color:#5c564e;}@media print{[data-aora-ad-lower]{display:none !important;}}";
+    document.head.appendChild(style);
+    var wrap = document.createElement("aside");
+    wrap.setAttribute("data-aora-ad-lower", "");
+    wrap.setAttribute("aria-label", "Advertisement");
+    var label = document.createElement("p");
+    label.textContent = "Advertisement";
+    var link = document.createElement("a");
+    link.href = "https://www.australianoffroadacademy.com.au/";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    var img = document.createElement("img");
+    img.src = "https://aora73.github.io/aora-shelf/ads/" + pick[0];
+    img.alt = pick[1] + " Australian Offroad Academy.";
+    img.width = 720;
+    img.height = 900;
+    link.appendChild(img);
+    wrap.appendChild(label);
+    wrap.appendChild(link);
+    lower.appendChild(wrap);
+  }
+  var _move = move;
+  move = function () {
+    _move();
+    placeLower();
+  };
   move();
   new MutationObserver(move).observe(document.body, { childList: true, subtree: true });
   window.addEventListener("load", move);

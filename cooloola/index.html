@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cooloola with Dingo Dave</title>
+<meta name="description" content="Visitor fact sheet for Cooloola and the seven Teewah Beach camp zones, from Dingo Dave and the Australian Offroad Academy.">
+<meta name="theme-color" content="#001e3c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,660&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#f4efe4; --ink:#1c1915; --navy:#001e3c; --orange:#d24628; --sand:#e7dcc8; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:1.05rem/1.5 "Source Sans 3", sans-serif; }
+  .wrap { width:min(46rem, calc(100% - 2rem)); margin:0 auto; padding:1.1rem 0 4rem; }
+  header .row { display:flex; align-items:center; justify-content:space-between; gap:0.75rem; }
+  header img.aora { height:2.8rem; width:auto; }
+  .rule { height:2px; background:var(--orange); margin:0.8rem 0 1.1rem; }
+  .kicker { margin:0; color:var(--orange); font-size:0.75rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; }
+  h1, h2, h3 { font-family:Fraunces, Georgia, serif; color:var(--navy); font-weight:560; line-height:1.15; }
+  h1 { font-size:2.4rem; margin:0.15rem 0 0; }
+  .sub { font-family:Fraunces, Georgia, serif; font-size:1.25rem; color:#334e6b; margin:0.2rem 0 0; }
+  .by { color:#5c564e; font-size:0.92rem; }
+  a { color:var(--navy); font-weight:650; text-decoration:underline; text-decoration-color:var(--orange); text-underline-offset:3px; }
+  nav { position:sticky; top:0; background:rgba(244,239,228,.95); padding:0.6rem 0; border-bottom:1px solid rgba(0,30,60,.12); display:flex; flex-wrap:wrap; gap:0.4rem; }
+  nav a { display:inline-flex; align-items:center; min-height:2.75rem; padding:0 0.75rem; border:1px solid rgba(0,30,60,.18); border-radius:999px; text-decoration:none; font-size:0.92rem; }
+  section { padding-top:2rem; }
+  h2 { font-size:1.8rem; margin:0 0 0.4rem; }
+  .pills { display:flex; flex-wrap:wrap; gap:0.4rem; }
+  button, select { font:inherit; }
+  button.pill, button.zone { min-height:2.75rem; border:0; border-radius:999px; background:var(--sand); color:var(--navy); font-weight:700; padding:0 0.8rem; cursor:pointer; }
+  button.on { background:var(--navy); color:var(--paper); }
+  button.zone { width:100%; border-radius:8px; display:flex; justify-content:space-between; align-items:center; }
+  button.zone.off { opacity:.45; }
+  .card, .box { border:1px solid rgba(0,30,60,.12); border-radius:12px; padding:1rem; background:rgba(231,220,200,.4); margin-top:0.6rem; }
+  .grid { display:grid; gap:0.75rem; }
+  @media (min-width:700px) { .split { display:grid; grid-template-columns:11rem 1fr; gap:1rem; align-items:start; } .two { display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; } .fees { display:grid; grid-template-columns:repeat(4,1fr); gap:0.6rem; } }
+  .warn { background:rgba(210,70,40,.12); border-radius:8px; padding:0.7rem; font-weight:700; color:var(--navy); margin-top:0.8rem; }
+  .note { color:#5c564e; font-size:0.92rem; }
+  .money { font-family:Fraunces, Georgia, serif; font-size:2rem; color:var(--navy); margin:0.6rem 0 0; }
+  .pack { display:flex; gap:0.7rem; width:100%; text-align:left; background:rgba(231,220,200,.35); border:1px solid rgba(0,30,60,.1); border-radius:8px; padding:0.7rem; min-height:2.75rem; cursor:pointer; }
+  .tick { width:1.15rem; height:1.15rem; border:1px solid var(--navy); border-radius:4px; flex:none; display:grid; place-items:center; }
+  .pack.on .tick { background:var(--navy); color:var(--paper); }
+  .pack.on span.txt { color:#8a8378; text-decoration:line-through; }
+  .step { display:flex; align-items:center; justify-content:space-between; gap:0.3rem; background:#fff; border-radius:8px; padding:0.35rem; }
+  .step b { font-size:0.78rem; letter-spacing:.04em; text-transform:uppercase; color:var(--navy); }
+  .step button { width:2.2rem; height:2.2rem; border-radius:8px; border:0; background:var(--navy); color:var(--paper); font-weight:700; cursor:pointer; }
+  select { min-height:2.75rem; width:100%; margin-top:0.3rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="row">
+    <a href="https://www.australianoffroadacademy.com.au/"><img class="aora" alt="Australian Offroad Academy" src="https://aora73.github.io/aora-shelf/aora-logo.png"></a>
+    <a href="https://www.australianoffroadacademy.com.au/about-dingo-dave">Dingo Dave</a>
+  </div>
+  <div class="rule"></div>
+  <p class="kicker">Visitor fact sheet</p>
+  <h1>Cooloola</h1>
+  <p class="sub">Teewah Beach and the seven camp zones</p>
+  <p>Cooloola is the part of Great Sandy National Park between Noosa North Shore and Rainbow Beach. Teewah Beach is about 40 km of sand. The seven camp zones are on that beach, behind the dunes. No toilets, no drinking water, and you don't book a numbered site.</p>
+  <p>We've trained on this beach, and we've camped on it. Watch the tide, keep to the speed limits, and stay in the zone on your permit. For the current rules, use the <a href="https://parks.qld.gov.au/parks/cooloola">Queensland Parks website</a>, not a third-party site.</p>
+  <p class="by">Dingo Dave, Australian Offroad Academy. Checked 8 December 2026. Fees usually go up in July. Read the conditions report before you leave.</p>
+</header>
+<nav>
+  <a href="#zones">Zones</a><a href="#drive">The drive</a><a href="#permits">Permits</a><a href="#rules">Rules</a><a href="#pack">Pack list</a>
+</nav>
+<section id="zones">
+  <h2>Which zone</h2>
+  <p>You book a zone, not a site. Check in after 2 pm and leave by 11 am. Camp on an existing site behind the dunes. If your zone is full, you can't move into the next one. That's a different permit. The longest stay is 29 nights.</p>
+  <p>Zone 1 is the north end, closest to Double Island Point. Zone 7 is the south end, the first one you reach from the third cutting. Caravans are only allowed in 2, 4, 5 and 7. Zones 1, 3 and 6 are tents and high-clearance camper trailers. The <a href="https://parks.qld.gov.au/parks/cooloola/camping">caravan restrictions</a> are on the Queensland Parks camping page.</p>
+  <div class="pills" id="rigs"></div>
+  <div class="pills" id="approach" style="margin-top:0.4rem"></div>
+  <p id="suggest"></p>
+  <div class="split">
+    <div>
+      <p class="kicker">North · Double Island Point</p>
+      <div id="zonebtns"></div>
+      <p class="kicker">South · third cutting</p>
+    </div>
+    <article class="card" id="zonedetail"></article>
+  </div>
+  <p class="note">The kilometre marks are from each zone's Queensland Parks page. Zone 2's page lists both 21 km and 33 km, so follow the signs, not the trip meter. There's no camping in the gaps. Zone 5 has none on either side. South of zone 7, Parks marks about 22 km with no camping. South of Red Canyon, zone 4 has two no-camping areas inside the zone.</p>
+  <p class="note" id="approachnote"></p>
+</section>
+<section id="drive">
+  <h2>The drive</h2>
+  <p>High-clearance 4WD only. The vehicle has to be registered and the driver licensed. Queensland road rules apply on the beach. Police do speed checks. Parks lists 80 km/h on the open beach, 40 km/h through the camping areas, 30 km/h on the inland tracks, and 10 to 20 km/h once you're in camp.</p>
+  <div class="two">
+    <article class="box"><h3>From Noosa</h3><p>Cable ferry at the end of Moorindil Street, Tewantin. Noosa North Shore Ferries publish $18 one way for a standard vehicle under 4.5 tonnes, and $36 if you're towing a trailer or caravan still under 4.5 tonnes combined. That's the ferry fare, not a Parks fee. Check the price, and don't miss the last ferry if you're coming off late.</p><p>You can't drive the beach between the first and third cuttings. The third cutting is where you drive onto the beach. South of the first cutting, toward the river mouth, vehicles, bikes and pets are banned. It protects shorebird habitat. Rangers patrol it.</p></article>
+    <article class="box"><h3>From Rainbow</h3><p>South on the beach near low tide. To the north end of zone 1, Parks says about 10 km down the beach, 1 km inland on Leisha Track, then another 8.8 km south. Mudlo Rocks are often blocked, even at low tide. If they look bad, don't try them. The north end of Leisha Track can be under water around high tide.</p><p>Inland, Freshwater Road leaves Rainbow Beach Road. The first 3 km to Bymien is fine for an ordinary car. After that it's high-clearance 4WD, and a vehicle permit applies. Parks calls the whole road a rough 19 km and the sand from Bymien about 16 km. It comes out at Freshwater, about 500 m from the beach. The zone 1 directions also say 12 km of sand, then 3 km south to the north end of the zone. The track changes. Check the conditions report.</p></article>
+  </div>
+  <h3>On the sand</h3>
+  <p>Parks says travel near low tide, and it's good advice. Save the tide times before you leave town. There's no phone coverage in the zones.</p>
+  <p>Let the tyres down before the sand gets soft. The pressure depends on the load, the tyre and the sand that day, so don't copy a number off the internet. Take a deflator, a gauge, a shovel, recovery boards, and rated recovery points. A tow ball is not a recovery point. Number plate cameras run all night. The rego on the permit has to match the vehicle.</p>
+  <p>Turtle nesting runs from 1 November 2026 to 1 May 2027. Drive slowly on the wet sand below the high tide mark. Avoid night driving and bright lights between 6 pm and 6 am. Ruts above the high tide line block the hatchlings. The coloured sand cliffs can collapse. Don't climb them, dig into them, or park under them. That alert runs to 25 March 2027.</p>
+  <p>No dogs on Cooloola's beaches or beach access tracks, including if you're only passing through to Inskip. Inskip is where campers can have dogs. If the dog is coming, use Cooloola Way or the Tin Can Bay and Rainbow Beach roads. Cooloola Way itself doesn't need a vehicle permit. The beach does.</p>
+</section>
+<section id="permits">
+  <h2>Two permits, before you leave home</h2>
+  <p>Camping permit and a vehicle access permit. Buy both before you lose phone reception. Bookings open 12 months ahead. For school holidays and long weekends, about six weeks out if you want a particular zone. Rangers check permits. Driving in without a vehicle permit is a $518 fine, and that amount goes up on 1 July each year.</p>
+  <p class="note">Camping, from 1 July: $7.75 a person a night, or $31 for a family. A family is one or two adults and their kids under 18, eight people at the most. Children under five are free. Where the family rate applies, this tally uses whichever is cheaper.</p>
+  <div class="box">
+    <div class="fees" id="steps"></div>
+    <label for="vap"><strong>Vehicle access permit</strong></label>
+    <select id="vap"></select>
+    <p class="money" id="total"></p>
+    <p class="note" id="breakdown"></p>
+    <p class="note">Doing K'gari as well? Parks sells a combined permit: $99.25 up to a month, $498.10 up to a year. Pay what the booking page shows, not this estimate. Ring 13 QGOV (13 74 68) if the website won't take the booking.</p>
+  </div>
+</section>
+<section id="rules">
+  <h2>What gets people fined</h2>
+  <article class="box"><h3>A real toilet, even for one night</h3><p>Sealed holding tank, something you can empty at a dump point. Bag toilets and bucket jobs are banned. Don't bury it, and don't tip it into a park toilet. Dump points: Beach Road at the second cutting on the Noosa North Shore, the Freshwater day-use service bay, and Clarkson Drive at Rainbow Beach. Rangers check.</p></article>
+  <article class="box"><h3>No fire on Teewah</h3><p>Campfires are prohibited in zones 1 to 7. The prohibition on the beach runs through to 3 July 2027. Cooking is a gas stove or a fully self-contained manufactured-fuel appliance, 20 cm off the ground and 2 metres from anything that burns. No braziers. No collecting sticks. Test it at home, and never inside a tent. A total fire ban can tighten that further.</p></article>
+  <article class="box"><h3>Generators off at 9 pm</h3><p>Up to 2.0 kVA, and a quiet one, from 7 am to 9 pm. Then off. Keep the noise down for the people camped next to you.</p></article>
+  <article class="box"><h3>Rubbish leaves with you</h3><p>No bins in the zones. Don't hang bags in the trees. Transfer stations sit on Freshwater Road, off Rainbow Beach Road, and at Beach Road, second cutting. Or take it home. Skip the glass if you can. Broken glass stays in the sand a long time.</p></article>
+  <article class="box"><h3>Stay off the dunes, and off the soaks</h3><p>Formed tracks only. Don't drive or park on vegetated dunes. Sand pegs, not ropes around trees. Setups on the same camping tag stay within 3 metres of each other. Fresh water in the creeks and the beach soaks is not for drinking, cooking, showering or swimming, and sand spears in the foredunes are not allowed. There is no drinking water in the zones.</p></article>
+  <aside class="warn"><h3>If it's windy</h3><p>Freshwater camping area is about 500 metres inland, in scribbly gum. Toilets, showers (hot water costs a couple of dollars), untreated water, and a phone. You still need a camping permit and a vehicle permit, and fires are still banned. Maximum stay is 29 nights. If a strong easterly is forecast, especially with kids or a rooftop tent, camp at Freshwater. You can still drive out to the beach during the day. Double Island Point has toilets on the northern side of the beach, when you can get there.</p></aside>
+</section>
+<section id="pack">
+  <h2>What I pack <span id="packed" class="note"></span></h2>
+  <p>Tick these off on your phone. They stay on this device. Do it before the ferry.</p>
+  <div id="packlist" class="grid"></div>
+  <p><button type="button" id="clear" class="pill">Clear the list</button></p>
+</section>
+<section>
+  <h2>Before you lose signal</h2>
+  <ul>
+    <li><a href="https://parks.qld.gov.au/parks/cooloola/camping">Book the zone · Queensland Parks, Cooloola camping</a></li>
+    <li><a href="https://parks.qld.gov.au/__data/assets/pdf_file/0021/162813/cooloola-conditions-report.pdf">Cooloola conditions report (PDF)</a></li>
+    <li><a href="https://parks.qld.gov.au/parks/cooloola/camping/park-specific-conditions">Park-specific conditions, fires and toilets</a></li>
+    <li><a href="https://parks.qld.gov.au/parks/cooloola/visiting-safely">Visiting safely, speeds and access</a></li>
+    <li><a href="https://parks.qld.gov.au/management/managed-areas/recreation/vehicle-permits">Vehicle access permit fees</a></li>
+    <li><a href="https://parks.qld.gov.au/camping/bookings">Camping fees and how a family is counted</a></li>
+    <li><a href="https://noosa-northshoreferries.com.au/ferry-tickets-and-prices/">Noosa North Shore ferry fares</a></li>
+  </ul>
+  <p class="note">For a life-threatening emergency, call Triple Zero (000). There's no listed mobile coverage in the zones, so take a PLB. The Great Sandy Information Centre, near the ferry on Moorindil Street, can sell permits. Parks lists it as about 8 am to 3 pm, closed Christmas Day. Don't count on the counter being open on a long weekend.</p>
+  <p class="note">Dingo Dave, Australian Offroad Academy. Read the conditions report on the day. If a sign on the beach says something different, follow the sign.</p>
+  <div class="rule"></div>
+  <p><a href="https://www.australianoffroadacademy.com.au/">australianoffroadacademy.com.au</a> · <a href="https://www.australianoffroadacademy.com.au/about-dingo-dave">About Dingo Dave</a></p>
+</section>
+</div>
+<script>
+const ZONES = [
+ {id:1,len:"1.1 km",m:1100,vans:false,from:"33 km north of the third cutting, up to Little Freshwater Creek",parks:"Northern end of the run. Open sites on grass and sand, behind the dunes, with a bit of shade from coastal trees and shrubs. No caravans. The nearest public toilets are at Freshwater day-use area, just north of this zone, and at Double Island Point. From where Freshwater Road meets the beach, it's about 3 km south to the north end.",dave:"I use this with a camper trailer when I want to be near Double Island Point. You can fish for bream and flathead, and whales come through in winter. If you need a toilet that isn't the one in the car, Freshwater is the closest.",href:"https://parks.qld.gov.au/parks/cooloola/camping/teewah-beach-1"},
+ {id:2,len:"2.4 km",m:2400,vans:true,from:"Just south of zone 1. The Parks distances for this zone don't match",parks:"2.4 km, and the furthest north a caravan is allowed. Open sites on grass and sand, limited shade. One Parks page says 33 km from the third cutting to the southern end. The location line on the same site says 21 km. Use the zone signs. From Freshwater it's about 4.6 km south to the north end.",dave:"If I'm towing a van, this is as far north as I go. There's enough length to look for a site, and you're still close to Double Island Point and Freshwater. It gets windy, so peg the awning down.",href:"https://parks.qld.gov.au/parks/cooloola/camping/teewah-beach-2"},
+ {id:3,len:"2.8 km",m:2800,vans:false,from:"27 km north of the third cutting to the southern end",parks:"The longest zone. Parks calls it the central camp, and the booking page puts it toward the northern end. Lots of open sites behind the dunes, close to the beach. No caravans. From Freshwater it's about 7.5 km south to the north end.",dave:"On a long weekend I send tents and camper trailers here. It's the longest zone, so you've got a better chance of an existing site. Book it anyway. Turning up and hoping usually means driving back out in the dark.",href:"https://parks.qld.gov.au/parks/cooloola/camping/teewah-beach-3"},
+ {id:4,len:"1.75 km",m:1750,vans:true,from:"24 km north of the third cutting to the southern end",parks:"Midway along the beach, 1.75 km, and caravans are allowed. South of Red Canyon there are two large no-camping areas inside this zone, so you can't use the whole length. From Freshwater it's about 10.8 km south to the north end.",dave:"This works if you've got a van and a few days. Don't treat the whole 1.75 km as campsites. South of Red Canyon, Parks has closed two big sections inside the zone.",href:"https://parks.qld.gov.au/parks/cooloola/camping/teewah-beach-4"},
+ {id:5,len:"200 m",m:200,vans:true,from:"22 km north of the third cutting",parks:"Only 200 m, toward the Noosa end. The booking page says there is no camping directly north or south of it, and fewer sites, so book early. Grass and sand, limited shade. Caravans are allowed. From Freshwater it's about 14.2 km south to the north end.",dave:"Only 200 metres, with no camping on either side. Vans are allowed. It looks quiet until it's full. Book it early.",href:"https://parks.qld.gov.au/parks/cooloola/camping/teewah-beach-5"},
+ {id:6,len:"340 m",m:340,vans:false,from:"21 km north of the third cutting to the southern end",parks:"340 m. No caravans. The sites sit in among she-oaks, banksias and pandanus, so there's a bit more cover than the open zones. Still not much shade. From Freshwater it's about 15.5 km south to the north end.",dave:"Useful if you're coming from the ferry, you're not towing, and you don't want to drive all the way to zone 1. You've got a bit of tree cover here. It's still small. Book it.",href:"https://parks.qld.gov.au/parks/cooloola/camping/teewah-beach-6"},
+ {id:7,len:"200 m",m:200,vans:true,from:"20 km north of the third cutting",parks:"Southern end of the camping, about 200 m, and the first zone north of the third cutting. Caravans are allowed. Open sites on grass and sand, limited shade, and not many of them. Parks says book early.",dave:"This is the first zone after the third cutting, and it's only 200 metres. It's an easy first night off the ferry, which is why it fills up. Have the permit before you queue.",href:"https://parks.qld.gov.au/parks/cooloola/camping/teewah-beach-7"}
+];
+const VAPS=[{id:"day",label:"1 day, booked online",price:15.4},{id:"counter",label:"1 day, not online",price:23.3},{id:"week",label:"Up to 1 week",price:39.25},{id:"month",label:"Up to 1 month",price:61.8},{id:"year",label:"Up to 1 year",price:311}];
+const PACK=[["vap","Vehicle access permit, registration matched to the vehicle"],["camp","Camping permit for the actual zone, not the one next door"],["tides","Tide times saved before you lose phone service"],["conditions","Cooloola conditions report read the morning you leave"],["fuel","Full fuel. There is no servo on the beach"],["water","Drinking water. I pack at least 4 litres a person a day"],["toilet","Portable toilet with a sealed tank. Not a bag. Not a bucket"],["stove","Gas stove tested at home. No fire, no brazier"],["recovery","Deflator, gauge, shovel, boards, rated recovery points"],["pegs","Sand pegs. Don't tie ropes to the trees"],["shade","Awning or gazebo. Shade is limited"],["rubbish","Rubbish in a sealed container. Don't hang bags in trees"],["safety","First aid, torch, and a PLB. Help can be hours away"],["dog","No dogs on the beach, including in the car"]];
+let rig="any", approach="noosa", zoneId=4, nights=2, adults=2, kids=0, under5=0, vap="week";
+let packed={};
+try { packed=JSON.parse(localStorage.getItem("cooloola-pack")||"{}"); } catch(e) {}
+const money=n=>n.toLocaleString("en-AU",{style:"currency",currency:"AUD"});
+function suggest(){
+  if(rig==="van") return "With a van, book zone 2, 4, 5 or 7. Zone 2 is the furthest north. Zone 7 is the shortest drive from the ferry and it fills up. Zone 4 is the one I use when people want a few days.";
+  if(rig==="camper") return "A high-clearance camper trailer can use any of the seven. Zone 1 if you want Double Island Point. Zone 3 on a busy weekend, because it's the longest. Zones 1, 3 and 6 don't take caravans.";
+  if(rig==="tent") return "A tent can go in any zone. I usually pick 1 or 3 rather than the short ones that also take vans. Bring shade.";
+  return "Pick a zone. Zone 1 is north, toward Double Island Point. Zone 7 is south, toward the ferry. You book the zone, then use an existing site in it.";
+}
+function draw(){
+  const rigs=[["any","Any rig"],["tent","Tent"],["camper","Camper trailer"],["van","Caravan"]];
+  document.getElementById("rigs").innerHTML=rigs.map(([id,l])=>`<button class="pill ${rig===id?"on":""}" data-rig="${id}">${l}</button>`).join("");
+  document.getElementById("approach").innerHTML=[["noosa","From Noosa"],["rainbow","From Rainbow"]].map(([id,l])=>`<button class="pill ${approach===id?"on":""}" data-ap="${id}">${l}</button>`).join("");
+  document.getElementById("suggest").textContent=suggest();
+  document.getElementById("zonebtns").innerHTML=ZONES.map(z=>{
+    const ok=rig!=="van"||z.vans;
+    const h=Math.max(44,Math.round(z.m/2800*86));
+    return `<button class="zone ${zoneId===z.id?"on":""} ${ok?"":"off"}" data-z="${z.id}" style="height:${h}px"><span>Zone ${z.id}</span><span>${z.len}</span></button>`;
+  }).join("");
+  const z=ZONES.find(x=>x.id===zoneId);
+  const bad=rig==="van"&&!z.vans;
+  document.getElementById("zonedetail").innerHTML=`<div style="display:flex;justify-content:space-between;gap:.5rem"><h3 style="margin:0">Zone ${z.id}</h3><strong>${z.vans?"Caravans allowed":"No caravans"}</strong></div><p class="note">${z.len} · ${z.from}</p>${bad?'<p class="warn">Parks will not take a caravan in this zone. Book 2, 4, 5 or 7.</p>':""}<p>${z.dave}</p><p class="note">${z.parks}</p><p><a href="${z.href}">Queensland Parks, zone ${z.id}</a></p>`;
+  document.getElementById("approachnote").textContent=approach==="noosa"?"From the ferry you're driving north into zone 7 first, about 20 km past the third cutting. Zone 1 is the long run, out near 33 km.":"From Rainbow Beach you reach zone 1 first, after Leisha Track. The smaller zones near Noosa are a long way south, and you still need a low tide.";
+  const fields=[["Nights",nights,"nights"],["Adults",adults,"adults"],["Kids 5\u201317",kids,"kids"],["Under 5",under5,"under5"]];
+  document.getElementById("steps").innerHTML=fields.map(([l,v,k])=>`<div class="step"><button data-step="${k}" data-d="-1">\u2212</button><div><b>${l}</b><div>${v}</div></div><button data-step="${k}" data-d="1">+</button></div>`).join("");
+  document.getElementById("vap").innerHTML=VAPS.map(v=>`<option value="${v.id}" ${vap===v.id?"selected":""}>${v.label} \u00b7 ${money(v.price)}</option>`).join("");
+  const people=adults+kids+under5, paying=adults+kids, per=paying*7.75;
+  const family=adults>=1&&adults<=2&&people<=8&&per>31;
+  const perNight=family?31:per;
+  const camp=perNight*nights;
+  const permit=VAPS.find(v=>v.id===vap).price;
+  document.getElementById("total").textContent=money(camp+permit);
+  document.getElementById("breakdown").textContent=`Camping ${money(camp)} for ${nights} night${nights===1?"":"s"}${family?" at the family rate":" at "+money(perNight)+" a night"}, plus ${money(permit)} for the vehicle. One vehicle. Add another rig, add another permit.`;
+  const on=PACK.filter(([id])=>packed[id]).length;
+  document.getElementById("packed").textContent=`${on}/${PACK.length}`;
+  document.getElementById("packlist").innerHTML=PACK.map(([id,l])=>`<button class="pack ${packed[id]?"on":""}" data-pack="${id}"><span class="tick">${packed[id]?"\u2713":""}</span><span class="txt">${l}</span></button>`).join("");
+}
+document.body.addEventListener("click",e=>{
+  const t=e.target.closest("button"); if(!t) return;
+  if(t.dataset.rig) rig=t.dataset.rig;
+  if(t.dataset.ap) approach=t.dataset.ap;
+  if(t.dataset.z) zoneId=+t.dataset.z;
+  if(t.dataset.step){
+    const k=t.dataset.step, d=+t.dataset.d;
+    const lim={nights:[1,29],adults:[1,12],kids:[0,10],under5:[0,6]};
+    const cur={nights,adults,kids,under5};
+    cur[k]=Math.min(lim[k][1],Math.max(lim[k][0],cur[k]+d));
+    nights=cur.nights; adults=cur.adults; kids=cur.kids; under5=cur.under5;
+  }
+  if(t.dataset.pack){ packed[t.dataset.pack]=!packed[t.dataset.pack]; localStorage.setItem("cooloola-pack",JSON.stringify(packed)); }
+  if(t.id==="clear"){ packed={}; localStorage.removeItem("cooloola-pack"); }
+  draw();
+});
+document.getElementById("vap").addEventListener("change",e=>{ vap=e.target.value; draw(); });
+draw();
+</script>
+<script src="https://aora73.github.io/aora-shelf/ads/aora-ad.js" defer></script>
+</body>
+</html>

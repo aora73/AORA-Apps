@@ -187,7 +187,7 @@ function draw(){
   }).join("");
   const z=ZONES.find(x=>x.id===zoneId);
   const bad=rig==="van"&&!z.vans;
-  document.getElementById("zonedetail").innerHTML=`<div style="display:flex;justify-content:space-between;gap:.5rem"><h3 style="margin:0">Zone ${z.id}</h3><strong>${z.vans?"Caravans allowed":"No caravans"}</strong></div><p class="note">${z.len} · ${z.from}</p>${bad?'<p class="warn">Parks won\\'t take a caravan in this zone. Book 2, 4, 5 or 7.</p>':""}<p>${z.dave}</p><p class="note">${z.parks}</p><p><a href="${z.href}">Queensland Parks, zone ${z.id}</a></p>`;
+  document.getElementById("zonedetail").innerHTML=`<div style="display:flex;justify-content:space-between;gap:.5rem"><h3 style="margin:0">Zone ${z.id}</h3><strong>${z.vans?"Caravans allowed":"No caravans"}</strong></div><p class="note">${z.len} · ${z.from}</p>${bad?'<p class="warn">Parks will not take a caravan in this zone. Book 2, 4, 5 or 7.</p>':""}<p>${z.dave}</p><p class="note">${z.parks}</p><p><a href="${z.href}">Queensland Parks, zone ${z.id}</a></p>`;
   document.getElementById("approachnote").textContent=approach==="noosa"?"From the ferry you're driving north into zone 7 first, about 20 km past the third cutting. Zone 1 is the long run, out near 33 km.":"From Rainbow Beach you reach zone 1 first, after Leisha Track. The smaller zones near Noosa are a long way south, and you still need a low tide.";
   const fields=[["Nights",nights,1,29,"nights"],["Adults",adults,1,12,"adults"],["Kids 5–17",kids,0,10,"kids"],["Under 5",under5,0,6,"under5"]];
   document.getElementById("steps").innerHTML=fields.map(([l,v,, ,k])=>`<div class="step"><button data-step="${k}" data-d="-1">−</button><div><b>${l}</b><div>${v}</div></div><button data-step="${k}" data-d="1">+</button></div>`).join("");

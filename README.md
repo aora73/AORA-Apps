@@ -22,7 +22,6 @@ Traveller guide. The site root redirects here.
 
 - Live: https://aora73.github.io/AORA-Apps/music-trail/
 - Source in this repo: `music-trail/`
-- App repo: https://github.com/aora73/outback-music-trail
 
 ## Queensland Country caravan guide
 
